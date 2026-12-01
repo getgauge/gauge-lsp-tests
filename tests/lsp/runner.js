@@ -24,7 +24,7 @@ function prerequisite(projectPath, runner) {
         if (process.env.RUBY_PLUGIN_GRPC_SOURCE_BRANCH) {
             result += `\n    gem 'grpc', :github => 'grpc/grpc', :branch => '${process.env.RUBY_PLUGIN_GRPC_SOURCE_BRANCH}', :submodules => true, :group => [:development, :test]\n`;
         } else {
-            result += "\n    gem 'grpc', '!= 1.85.0', :platforms => [:windows] # Not compiled for x64-mingw-ucrt";
+            result += "\n    gem 'grpc', '!= 1.85.0', '!= 1.85.4', '!= 1.86.0', :platforms => [:windows] # Not compiled for x64-mingw-ucrt";
         }
         file.write(gemFilePath, result);
         var vendorFolderPath = path.join(process.cwd(), "data", "vendor");
