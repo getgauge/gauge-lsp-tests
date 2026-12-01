@@ -13,7 +13,7 @@
     "vscode-uri": "^3.2.0"
   },
   "devDependencies": {
-    "eslint": "^10.11.0"
+    "eslint": "^10.16.0"
   },
   "repository": {
     "type": "git",
